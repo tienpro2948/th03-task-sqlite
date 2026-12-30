@@ -2,6 +2,8 @@
 
 Ứng dụng React Native (Expo) quản lý công việc lưu cục bộ trên thiết bị bằng `expo-sqlite`: thêm, đọc, sửa, xóa, tìm kiếm; tắt hẳn ứng dụng rồi mở lại dữ liệu vẫn còn.
 
+https://snack.expo.dev/@tienprosieucap/th03-task-sqlite
+
 ## Trạng thái
 
 Đã viết xong mã nguồn cho toàn bộ chức năng bên dưới. Phần chạy thử trên điện thoại thật đang để **CHƯA THỬ** (em tự chạy rồi điền kết quả vào bảng "Tự kiểm thử").
